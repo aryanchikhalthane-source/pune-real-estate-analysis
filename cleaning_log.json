@@ -1,0 +1,9 @@
+{
+  "raw_rows": 6130,
+  "duplicates_removed": 230,
+  "locality_values_standardised": 650,
+  "possession_missing_labelled_not_specified": 59,
+  "rows_dropped_missing_price_area_or_locality": 199,
+  "outliers_removed": 20,
+  "clean_rows": 5681
+}
